@@ -1,0 +1,18 @@
+Collecting numpy
+  Using cached numpy-2.4.1-cp311-cp311-win_amd64.whl.metadata (6.6 kB)
+Collecting scipy
+  Using cached scipy-1.17.0-cp311-cp311-win_amd64.whl.metadata (60 kB)
+Collecting ml-dtypes
+  Using cached ml_dtypes-0.5.4-cp311-cp311-win_amd64.whl.metadata (9.2 kB)
+Collecting jax[cpu]
+  Using cached jax-0.8.2-py3-none-any.whl.metadata (13 kB)
+Collecting jaxlib<=0.8.2,>=0.8.2 (from jax[cpu])
+  Using cached jaxlib-0.8.2-cp311-cp311-win_amd64.whl.metadata (1.4 kB)
+Requirement already satisfied: opt_einsum in c:\users\nakashima\.pyenv\pyenv-win\versions\3.11.9\lib\site-packages (from jax[cpu]) (3.4.0)
+Using cached numpy-2.4.1-cp311-cp311-win_amd64.whl (12.6 MB)
+Using cached scipy-1.17.0-cp311-cp311-win_amd64.whl (36.4 MB)
+Using cached ml_dtypes-0.5.4-cp311-cp311-win_amd64.whl (210 kB)
+Using cached jaxlib-0.8.2-cp311-cp311-win_amd64.whl (60.3 MB)
+Using cached jax-0.8.2-py3-none-any.whl (2.9 MB)
+Installing collected packages: numpy, scipy, ml-dtypes, jaxlib, jax
+Successfully installed jax-0.8.2 jaxlib-0.8.2 ml-dtypes-0.5.4 numpy-2.4.1 scipy-1.17.0

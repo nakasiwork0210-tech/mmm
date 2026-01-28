@@ -1,0 +1,19 @@
+# --- Frontend (Next.js / React) ---
+**/node_modules/
+**/.next/
+**/dist/
+**/build/
+
+# --- Backend (Python / Meridian) ---
+**/venv/
+**/__pycache__/
+**/*.pyc
+.python-version
+
+# --- Security & Credentials ---
+.env
+secret_key.json
+
+# --- OS ---
+.DS_Store
+Thumbs.db

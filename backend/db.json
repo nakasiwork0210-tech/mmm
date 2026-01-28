@@ -1,0 +1,62 @@
+{
+  "status": "ready",
+  "channels": [
+    "TV_Ads",
+    "SNS_Ads"
+  ],
+  "channels_data": [
+    {
+      "id": "1",
+      "columnName": "TV_Ads",
+      "name": "テレビCM",
+      "category": "オフライン広告",
+      "stage": "刺激",
+      "beforeBudget": 33983748.0,
+      "afterBudget": 0,
+      "adStockRate": 0.6,
+      "saturationPoint": 0,
+      "impact": 0
+    },
+    {
+      "id": "2",
+      "columnName": "SNS_Ads",
+      "name": "SNS広告",
+      "category": "オンライン広告",
+      "stage": "刺激",
+      "beforeBudget": 9238884.0,
+      "afterBudget": 0,
+      "adStockRate": 0.2,
+      "saturationPoint": 0,
+      "impact": 0
+    }
+  ],
+  "history": [
+    {
+      "id": "e29dd1fb",
+      "fileName": "marketing_data_for_meridian.csv",
+      "status": "最新",
+      "createdAt": "2026/01/16 23:12",
+      "recordCount": 365
+    },
+    {
+      "id": "609742d5",
+      "fileName": "marketing_data_for_meridian.csv",
+      "status": "最新",
+      "createdAt": "2026/01/16 20:12",
+      "recordCount": 365
+    }
+  ],
+  "api_services": [
+    {
+      "id": "google",
+      "name": "Google Ads",
+      "status": "disconnected"
+    },
+    {
+      "id": "meta",
+      "name": "Meta Ads",
+      "status": "disconnected"
+    }
+  ],
+  "total_budget": 43222632.0
+}
